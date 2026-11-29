@@ -1,0 +1,498 @@
+[
+  {
+    "id": 1,
+    "titulo": "Oceanogràfic de Valencia",
+    "badgeNavidad": "🎆 Abierto 1 Ene (12h)",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "El mayor acuario de Europa: delfinario, túnel submarino de tiburones y ecosistemas marinos. Abierto todos los días (31 dic cierre 16h; 1 ene abre 12h).",
+    "precio": 39.45,
+    "url": "https://www.oceanografic.org/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/oVqeqictdsi14db4T_Cf9FC6VricH6AqHOrOX14Xl14/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzA1LzY3LzMyLzA0/LzM2MF9GXzU2NzMy/MDQyOF9aMFNHZEZ0/V0NuZWlhWjh3dklK/a1ZJUGlSNnF1YXdi/Ty5qcGc",
+      "https://imgs.search.brave.com/Ug3grWGqEGQi3BhiE-5aGd8zAfN6sOxil0nq2LDc3oA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tdWx0/aW1lZGlhLmNvbXVu/aXRhdHZhbGVuY2lh/bmEuY29tL0IxQTZD/MkU0NTI3NDQ5OTNC/OUJBRDU5OUY2NURE/RUY4L2ltZy83MDg2/OThGOEYwQTg0MDIw/QUU1OUU1MTNBMjNG/QTUzMi9DQUNfX0I0/QTc3ODIuanBnP3Jl/c3BvbnNpdmU",
+      "https://imgs.search.brave.com/j8ejX4_2YUMpuFQ_DfOscOHkXZWEfdWeZWe5n3LNZDw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMjE2/MDA1ODYwMS9lcy9m/b3RvL3ZhbGVuY2lh/LXZhbGVuY2lhbi1j/b21tdW5pdHktc3Bh/aW4tb2NlYW5vZ3Jh/ZmljLWtlZXBlcnMt/d2l0aC10aGUtdHdv/LWJlbHVnYS13aGFs/ZXMtcmVzY3VlZC5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/bldFWmlxM1FkV3Nu/elMyZGV6R0dYRDVp/M2VLSGhwOHlLWGoz/a0t0UTVhWT0",
+      "https://imgs.search.brave.com/Hj4ELxB1qeRjl-a-rxDvtGryZjBhL5rHhczppIedrQg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tdWx0/aW1lZGlhLmNvbXVu/aXRhdHZhbGVuY2lh/bmEuY29tL0IxQTZD/MkU0NTI3NDQ5OTNC/OUJBRDU5OUY2NURE/RUY4L2ltZy9CMzFG/QTQzQTZBNTU0QjMz/QkVEQ0Y4RUQ3OTg3/QUU3OC9DQUNfX0I0/QTc3NTYuanBnP3Jl/c3BvbnNpdmU",
+      "https://imgs.search.brave.com/LYrU66P-rVtFQ8ZZuYT7av1G6ieKOSZf-I7XT16ONwY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/aW1naXguaGVhZG91/dC5jb20vbWVkaWEv/aW1hZ2VzLzllNGEz/YWY0OWIxZGY0YTI1/ODJjN2NiMjM1NmNk/MTdlLTEzNjcwLXZh/bGVuY2lhLW9jZWFu/b2dyYSVDQyU4MGZp/Yy0xLWRheS1hZG1p/c3Npb24tdGlja2V0/cy0wNy5qcGc_YXV0/bz1jb21wcmVzcyxm/b3JtYXQmY3JvcD1m/YWNlcyZmaXQ9Y3Jv/cCZ3PTM4NDAmcT01/MA"
+    ]
+  },
+  {
+    "id": 2,
+    "titulo": "BIOPARC Valencia",
+    "badgeNavidad": "🎆 Abierto 1 Ene (11h)",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Parque zoológico de inmersión sin barreras visuales con hábitats africanos. Abierto todos los días (31 dic hasta 17h; 1 ene desde 11h).",
+    "precio": 32.5,
+    "url": "https://bioparcvalencia.es/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/KRS1IfKlKC49Ozj0gE3lIpi9e_N8Lwi3lswqfjlXrSw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by92YWxlbmNp/YS1zcGFpbi1qYW51/YXJ5LTMwLTIwMjYt/NjAwbnctMjc4OTk0/NjM0OS5qcGc",
+      "https://imgs.search.brave.com/GUpPyWgUwQRcDKso9NgrA8uuMnHdvx-CzM3q-ZSLjSI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iaW9w/YXJjdmFsZW5jaWEu/ZXMvd3AtY29udGVu/dC91cGxvYWRzLzIw/MjUvMTEvTm92aWVt/YnJlLTIwMjUtS3dh/bnphLWxhLWhlbWJy/YS1kZS1yaW5vY2Vy/b250ZS1lbWJhcmF6/YWRhLWVuLWxhLXNh/YmFuYS1kZS1CSU9Q/QVJDLVZhbGVuY2lh/LmpwZw",
+      "https://imgs.search.brave.com/2crZeZSL2xG6KuHxQyeJ0cXB5hCk6hL6OvEsLsov7mk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wYXJj/ZGVsdHVyaWEuZXMv/d3AtY29udGVudC91/cGxvYWRzLzIwMTkv/MDcvYmlvcGFyYy12/YWxlbmNpYS1jYW1w/YW5hcy1jb25zZXJ2/YWNpb24tMDEtMS04/MDB4NDAwLmpwZw",
+      "https://imgs.search.brave.com/eL68O2oll3J4JUem0upyu7xcfJvCY3_1jVvL9VQE0lU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iaW9w/YXJjLmVzL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI2LzA5L0Vs/LWdvcmlsYS1LYWJ1/bGktZW4tbGEtc2Vs/dmEtZWN1YXRvcmlh/bC1kZS1CSU9QQVJD/LVZhbGVuY2lhLmpw/Zw",
+      "https://imgs.search.brave.com/1Q-I6gfry82LbfrgaYsj3qhrUnbTWnnIpTIzExtlPmo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iaW9w/YXJjdmFsZW5jaWEu/ZXMvd3AtY29udGVu/dC91cGxvYWRzLzIw/MjYvMDgvTGVvbmFz/LWVuLUJJT1BBUkMt/VmFsZW5jaWEuanBn"
+    ]
+  },
+  {
+    "id": 3,
+    "titulo": "Estatua de Gulliver (Vista 360°)",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Escultura monumental de 70 metros con toboganes y rampas en el Jardín del Turia. Abierto 29-31 dic y 2 ene (cerrado 1 ene).",
+    "precio": 0,
+    "url": "https://www.google.com/maps/embed?pb=!4v1795950373571!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRHF2Y25zLUFF!2m2!1d39.46239028778545!2d-0.3594992155512816!3f325.422842534635!4f-15.078940948464151!5f0.7820865974627469",
+    "modoEscritorio": false,
+    "fotos": [
+        "https://imgs.search.brave.com/tflzfnUrG0JXv2FIlTdYr5V96biRW0Nk0v_2dvRWWZ8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by92YWxlbmNp/YS1zcGFpbi1tYXJj/aC0yMDE4LWFlcmlh/bC0yNjBudy0xMjU2/NjMxMTM5LmpwZw",
+        "https://imgs.search.brave.com/xbjWh3O69GMi5GqBzbGCY8dXtESW2Eqp6Fyy5g1qVNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hcnRp/c3Rhc2ZhbGxlcm9z/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/Z3VsbGl2ZXItdmFs/ZW5jaWEyLXR1cmlz/bW8tdmFsZW5jaWEu/anBlZw"
+    ]
+  },
+  {
+    "id": 4,
+    "titulo": "Museo de las Ciencias Príncipe Felipe",
+    "badgeNavidad": "🎆 Abierto 29 Dic - 2 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Museo interactivo de ciencia y tecnología en la Ciudad de las Artes. Abierto del 29 dic al 2 ene (horario reducido 31 dic y 1 ene).",
+    "precio": 9.90,
+    "url": "https://www.youtube.com/embed/fEu8Xs20vik",
+    "webOficial": "https://cac.es/museu-de-les-ciencies/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/Y7XuOmR_r6tOHSmYGYaGLAMUNVzWp9ZYod-BTsUIemQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cHVlZG92aWFqYXIu/ZXMvZG9jdW1lbnRv/c193ZWIvcHVudG9z/LzM2NzEvNTYyMTQ5/MjIxNF9mNDZlYTdk/MDcwX2IuanBn",
+      "https://imgs.search.brave.com/VPiFpNu30qTSabjWkBT098hfJ7ddOJzoqdDGxym96fQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy8x/LzEwL011c2V1X2Rl/X2xlc19DaWVuY2ll/c19QcmluY2lwZV9G/ZWxpcGVfLV9wYW5v/cmFtaW8uanBn",
+      "https://imgs.search.brave.com/oUHUBu8qI26ofT14w87ZJY9yIyEXBJybsY1AzhTPBZw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2IyLzY1/L2YzL2IyNjVmMzE2/N2U0MTI5NTIzYWM2/NmY1YzU4ZThjYWU1/LmpwZw"
+    ]
+  },
+  {
+    "id": 5,
+    "titulo": "Hemisfèric (Cine IMAX 3D)",
+    "badgeNavidad": "🎆 Sesiones 1 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Proyecciones digitales en pantalla cóncava gigante dentro de la Ciudad de las Artes. Sesiones disponibles todos los días (1 ene desde mediodía).",
+    "precio": 8.90,
+    "url": "https://www.youtube.com/watch?v=IVxsiryYwNM",
+    "webOficial": "https://cac.es/hemisferic/",
+    "modoEscritorio": false,
+    "fotos": [
+        "https://imgs.search.brave.com/uQ9kAtXiFEA90TG7gQ_3d9FLUiemy5fvVt5jGnbbScM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90dXJp/c21vbWVkaXRlcnJh/bmVvLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvZWxlbWVudG9y/L3RodW1icy9IZW1p/c2ZlcmljLWRlLVZh/bGVuY2lhMTEtcmRr/cG9xMGc5c2FteHRh/dDRucTFscWJzbXk4/bjg0ajQ3YXczYnhj/NW13LmpwZw",
+        "https://imgs.search.brave.com/YfeKBWd69Janoop1kbTOXqxTDPZVeGqH1lNgK95LvNQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvSC0z/OTJESUdfUlQ4Ui5q/cGc_aXRvaz1rVVFY/dGhtUw",
+        "https://imgs.search.brave.com/-LwgLvrX2PbyEkUPiHtuj2Tac8uPh9fCI0wOxGJh0J8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c3BhaW4uaW5mby9l/eHBvcnQvc2l0ZXMv/c2VndHVyLy5jb250/ZW50L2ltYWdlbmVz/L2NhYmVjZXJhcy1n/cmFuZGVzL3BhcnF1/ZXMtb2Npby9jaXVk/YWRfYXJ0ZXNfY2ll/bmNpYXNfdmFsZW5j/aWFfdDQ2MDA0MDgu/anBnXzYwNDg4OTM4/OS5qcGc"
+    ]
+  },
+  {
+    "id": 6,
+    "titulo": "La Lonja de la Seda",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Joya del gótico civil Patrimonio de la Humanidad con su Salón Columnario. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 2,
+    "url": "https://www.youtube.com/watch?v=-THrdP3QWxs",
+    "webOficial": "https://www.comunitatvalenciana.com/es/valencia/valencia/monumentos/lonja-de-la-seda-1",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/3lMXPtKOw4tu9xml6KK5woJJtjbHxEysr_5h-ZvA_Q0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjIx/MTkzNzY4MS9lcy9m/b3RvL2xhLWxvbmph/LWRlLWxhLXNlZGEt/ZXMtdW4tZWRpZmlj/aW8tY2l2aWwtZGUt/ZXN0aWxvLWclQzMl/QjN0aWNvLWVuLXZh/bGVuY2lhLWVzcGEl/QzMlQjFhLWV4dGVy/aW9yLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1ZcDZzS0h3/b0FjRTZBbFNqQ1g3/a3NvbmZBcERkZzly/MFhHYk1tbDNWWnNZ/PQ",
+      "https://imgs.search.brave.com/VlqK8Dy5H9FehddOpC65nc6vN2jpRsI0WRxpQp3MW_k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hcnRl/dmlhamVyby5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjIv/MTEvTG9uamEtZGUt/bGEtU2VkYS1WYWxl/bmNpYS1Hb3RpY28u/anBn",
+      "https://imgs.search.brave.com/nT-G0o9MZ3eGn62zOm0oFfVsGmx9aFl7Iq_SNPgYl24/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdDMu/aWRlYWxpc3RhLmNv/bS9uZXdzL2FyY2hp/dm9zL3N0eWxlcy9m/dWxsd2lkdGhfeGwv/cHVibGljLzIwMjQt/MDkvaW1hZ2VzL2xv/bmphX2RlX2xhX3Nl/ZGFfdmFsZW5jaWFf/ZXNwYW5hXzIwMTQt/MDYtMjlfZGRfMjMt/MjVfaGRyLmpwZz9W/ZXJzaW9uSWQ9aU10/NU03VjdJYkRLYlZN/TkhOMWJrRVNTNlJq/cmpjOTcmaD0yMWRm/ZTUzMiZpdG9rPXc4/bUhKSDV1"
+    ]
+  },
+  {
+    "id": 7,
+    "titulo": "Torres de Serranos",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Antigua puerta fortificada de la muralla medieval con vistas panorámicas del Turia. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 2,
+    "url": "https://www.youtube.com/watch?v=w8vaCleDmMQ",
+    "webOficial": "https://cultural.valencia.es/es/monumento/torres-de-serranos/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/Gce8I95S_V7YXJ2wyQP6y4BkUBHWfheqc06gf722MdA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE3LzIxLzk1Lzkz/LzM2MF9GXzE3MjE5/NTkzMDdfeWZ1aFZW/RGpWa3Q2S0hacGk0/ZmVxT01WRDVuT2VX/dWguanBn",
+      "https://imgs.search.brave.com/d93mzjoj7D2veIPbz5OIamhsdAkLKwFcDhuEYr-6Htk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9taXZp/YWplLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyMC8wNy90/b3JyZXMtc2VycmFu/b3MtdmFsZW5jaWEt/bm9jaGUtMTAyNHg3/NjguanBnP2F1dG89/Zm9ybWF0LGNvbXBy/ZXNzJnF1YWxpdHk9/NzUmd2lkdGg9Mzg0/MCZoZWlnaHQ9MjE2/MCZmaXQ9Y292ZXIm/Z3Jhdml0eT1jZW50/ZXImc2hhcnA9dHJ1/ZSZwcm9ncmVzc2l2/ZT10cnVl",
+      "https://imgs.search.brave.com/8C7lM0JGawGxPcVybN-0hpoE28v-SHfhlWwi3H7jE1M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE0/OTIwNzIzOC9lcy9m/b3RvL2NpdWRhZC1k/ZS12YWxlbmNpYS1l/c3BhJUMzJUIxYS12/aXN0YS1kZS1sYXMt/dG9ycmVzLWRlLXNl/cnJhbm9zLWVuLWVs/LWNyZXAlQzMlQkFz/Y3Vsby5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9NlZrRDRR/SkRNMVdMTlNTUW9a/eVJUSk5tZk9pb2pW/TzlUWk1uMWpVTE5s/QT0"
+    ]
+  },
+  {
+    "id": 8,
+    "titulo": "Torres de Quart",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Puerta medieval de estilo gótico tardío con marcas de cañonazos históricos. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 2,
+    "url": "https://www.youtube.com/watch?v=zaHOJ-xdzv4",
+    "webOficial": "https://cultural.valencia.es/es/monumento/torres-de-quart/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/hOG_skLVvT-GndJH33HEvwgbW0w1QPkVh2bKTMUiYi8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvODgx/MzYyMzEwL2VzL2Zv/dG8vdG9ycmVzLWRl/LXF1YXJ0LWVzLXVu/YS1kZS1sYXMtZG9j/ZS1wdWVydGFzLWRl/LWxhLWNpdWRhZC12/aWVqYS1kZS12YWxl/bmNpYS1lc3BhJUMz/JUIxYS5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9UXM5RExL/cXpBR0pCVTViZ19u/eDY1RGI1dENQSUpa/Y0pIb0R1cUtsUjM3/VT0",
+      "https://imgs.search.brave.com/1MnFghtF-uulNIMR9DhzpCBE22IJi1jAt6PVDB6MmEM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vbm9ydGhsZWcv/aW1hZ2UvdXBsb2Fk/L3RfYXNwZWN0X18x/Ni05LS1maWxsLXNt/YXJ0L2Nfc2NhbGUs/Zl9hdXRvLHFfYXV0/byx3XzEzNTAvdmFs/ZW5jaWEzL3RvcnJl/cy1kZS1xdWFydC1n/ZW5lcmFsLXZpZXdf/X05vcnRobGVnLS1j/b3B5cmlnaHQuanBn",
+      "https://imgs.search.brave.com/RdmTSfMzldR3jdEQpG_QuwZP7ZyotXWNXxuqLHWpPg8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi90b3dl/cnMtcXVhcnQtdG9y/cmVzLWRlLW9uZS10/d2VsdmUtZ2F0ZXMt/Zm9ybWVkLXBhcnQt/YW5jaWVudC1jaXR5/LXdhbGwtdmFsZW5j/aWEtMjAwODY0OTUz/LmpwZw"
+    ]
+  },
+  {
+    "id": 9,
+    "titulo": "Catedral de Valencia y Santo Cáliz",
+    "badgeNavidad": "⛪ 1 Ene Solo Culto",
+    "abierto1Ene": false,
+    "especialNavidad": true,
+    "descripcion": "Templo gótico con la Capilla del Santo Cáliz y museo catedralicio. Visita turística 29-31 dic y 2 ene (1 ene solo culto religioso).",
+    "precio": 18,
+    "url": "https://catedraldevalencia.es/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/hRI66eUunHYJt0nawsoAtjJUiRXCM9OuGMQOsZlEad8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9saXZl/LnN0YXRpY2ZsaWNr/ci5jb20vNjU1MzUv/NTIyMzUyMjgyODNf/ZTY1YmM1OTNmNS5q/cGc",
+      "https://imgs.search.brave.com/sWvPHGq1c4rYkBa7UZQLB9tfVrQvWFT4YD7MSLS-65Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvSU1H/XzA5ODlfMTAyNC5q/cGc_aXRvaz1tdE90/UXRyMg",
+      "https://imgs.search.brave.com/Sa3p1qD6oXvUjXNIrKMzDHcHU4m2NFkxsN7Rrm_oeUY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aG9sYS5jb20vaG9y/aXpvbi9zcXVhcmUv/NmMxNTc2YTY3NDVl/LXNodXR0ZXJzdG9j/azQ1OTcwNDg0OC5q/cGc"
+    ]
+  },
+  {
+    "id": 10,
+    "titulo": "Subida al Miguelete (El Micalet)",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Torre campanario de la Catedral con 207 escalones y vistas 360° de Ciutat Vella. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 3,
+    "url": "https://catedraldevalencia.es/el-miguelete/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/SU8MjIs4bKFQtRYLBcmhntLpU3ZBEg-_xSWlVtuNUcw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvbWln/dWVsZXRlLWNpZWxv/LmpwZz9pdG9rPTZK/RkNpa3BH",
+      "https://imgs.search.brave.com/XHKfJwzuuCc3fI0k1do3rjo06E8GU-uKSEkCXVEcv0Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnVyZ29jYXIuZXMv/d3AtY29udGVudC91/cGxvYWRzLzIwMTQv/MDIvdmFsZW5jaWFl/bG1pZ3VlbGV0ZTEu/anBn",
+      "https://imgs.search.brave.com/eRRcIEtRkC9oWuWu_P2iUasfI-KMD12l3hkDWnZLHMg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9leHBl/cmllbmNlc3ZhbGVu/Y2lhLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNC8wNi9T/dWJpZGEtYWwtTWln/dWVsZXRlLTYud2Vi/cA"
+    ]
+  },
+  {
+    "id": 11,
+    "titulo": "Iglesia de San Nicolás (Capilla Sixtina Valenciana)",
+    "badgeNavidad": "⛪ 1 Ene Solo Culto",
+    "abierto1Ene": false,
+    "especialNavidad": true,
+    "descripcion": "Templo gótico cubierto por casi 2.000 m² de frescos barrocos restaurados. Visita turística 29-31 dic y 2 ene (1 ene solo culto).",
+    "precio": 18,
+    "url": "https://www.sannicolasvalencia.com/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/Odnj5VOC0D9nUluNOB9IxM7g19QHlwu0F16_X0H-dcM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9vZmZs/b2FkbWVkaWEuZmV2/ZXJ1cC5jb20vdmFs/ZW5jaWFzZWNyZXRh/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMC8xMS8xNjA2/MzcwMy9wYXJyb3F1/aWEtMTAyNHg2ODMu/anBn",
+      "https://imgs.search.brave.com/bkOfuYMa77v6HzNx2P-t2EQErNWJhS4XufJ7JadX17M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aGF5cXVldmVyLmNv/bS9kb2N1bWVudG9z/L2ZpY2hhcy9mb3Rv/cy8yODkyLmpwZw",
+      "https://imgs.search.brave.com/XTy71w_3Ntu8uoWels5CJ_ilbyTMVt3TI82ZepTYf1o/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wbGFu/dmFsZW5jaWEuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIz/LzA3L3Nhbm5pY29s/YXNwb3J0YWRhLTEw/MjR4NTc2LmpwZw"
+    ]
+  },
+  {
+    "id": 12,
+    "titulo": "Palacio del Marqués de Dos Aguas (Museo Nacional de Cerámica)",
+    "badgeNavidad": "🚫 Cerrado 31 Dic y 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Impresionante fachada alabastrina rococó y colección histórica de cerámica. Abierto 29-30 dic y 2 ene; cerrado 31 dic y 1 ene.",
+    "precio": 3,
+    "url": "https://www.youtube.com/watch?v=42vLQt7Xa1Y",
+    "webOficial": "https://www.cultura.gob.es/mnceramica/home.html",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/KAfxYVaXHlxqznfiwylxqdmnPgiaNWVSDHUQTVQisvs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS50aW1lb3V0LmNv/bS9pbWFnZXMvMTA1/MzE0NDQ2Lzc1MC80/MjIvaW1hZ2UuanBn",
+      "https://imgs.search.brave.com/XVy7d28TLcDS0ng32NmA3P6Zl_dADD9BRFA7cctUMz4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tdWx0/aW1lZGlhLmNvbXVu/aXRhdHZhbGVuY2lh/bmEuY29tLzJFQkFB/Q0Y3ODkxNjRCRkI4/MTkyQjdFMkVBMkEx/RDA4L2ltZy9DMkJD/MjEzRkMyNkI0Nzk1/OTU3RjBDMTdDN0NC/OTc0RS9QYWxhY2lv/X2RlbF9NYXJxdWVz/X2RlX0Rvc19BZ3Vh/c18tX011c2VvX05h/Y2lvbmFsX2RlX0Nl/cmFtaWNhX183SDlB/NTk0M18yMDE4MDIw/Ny5qcGc_cmVzcG9u/c2l2ZQ",
+      "https://imgs.search.brave.com/37CYWDO2Xml-z5KhFB6QwysGYRdwoXLGoYWguOa1elI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90dXJp/c3BhaW4uZXMvd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMTIv/TXVzZW8tTmFjaW9u/YWwtZGUtQ2VyYW1p/Y2EteS1BcnRlcy1T/dW50dWFyaWFzMi5q/cGc"
+    ]
+  },
+  {
+    "id": 13,
+    "titulo": "Museo de Bellas Artes de Valencia",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Segunda mayor pinacoteca de España con obras de Sorolla, Goya y Velázquez. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 0,
+    "url": "https://www.youtube.com/watch?v=mpZHB7D-GPc",
+    "webOficial": "https://museobellasartesvalencia.gva.es/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/dLLPe5961mUnzY1O-kdOwKuRGgBVe4iajLAt8miLAq4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuYXJ0ZWluZm9y/bWFkby5jb20vcmVz/b3VyY2VzL2FwcC9k/b2NzL29yZ2FuaXph/Y2lvbi8xMy8xMDAz/MTMvZmFjaGFkYV9t/dXNlb183LmpwZw",
+      "https://imgs.search.brave.com/IrKpC6k-pDG3WcxCibddv8rwdpqa395iAYxzaGErg_E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS50aW1lb3V0LmNv/bS9pbWFnZXMvMTA1/NDM0OTI5Lzc1MC80/MjIvaW1hZ2UuanBn",
+      "https://imgs.search.brave.com/7xM6kLnver40WDy7cm0UqtdAyJXuq2OItPuiAyEHd1s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tdWx0/aW1lZGlhLmNvbXVu/aXRhdHZhbGVuY2lh/bmEuY29tL0E0NjdB/MDJGRDQwNDQxQTg4/QkE5M0QxNkUyRUVD/MDAxL2ltZy9DNEJG/RDk1ODc3ODQ0QTk4/QjUwQTdEMjI2MDkz/OUMzQy9NdXNlb19C/ZWxsYXNfQXJ0ZXNf/N0g5QTAzMzguanBn/P3Jlc3BvbnNpdmU"
+    ]
+  },
+  {
+    "id": 14,
+    "titulo": "IVAM (Institut Valencià d'Art Modern)",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Referente internacional de arte moderno y contemporáneo con obra de Julio González. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 5,
+    "url": "https://ivam.es/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/Dulk1ezXzE1Ks-__IawngTBmvnR9mSRdidDwWjL-SQU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/Y2xvcmlhbi5jb20v/aW1nL2NsaWVudHMv/SVZBTS9hY3Rpdmlk/YWRlcy93aGF0c2Fw/cF9pbWFnZV8yMDIz/LTA2LTIxX2F0XzEx/LjQ0LjMxLmpwZWc",
+      "https://imgs.search.brave.com/sZwp1jdm69F4gACkQBPAdcpumhDhBiEqT3NT1Y1_Nic/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pdmFt/LmVzL3dwLWNvbnRl/bnQvdXBsb2Fkcy8x/NzA2MjZfRURVQ19G/b3RvMDFfSVZBTV9F/eHBvc2ljaW9uLXBl/cm1hbmVudGUtTGEt/Q29sZWNjaW9uLWRl/bC1JVkFNLWhhc3Rh/LWhveS0lQzIlQTkt/TWlndWVsLUxvcmVu/em8tSVZBTS04NzB4/NDMwLmpwZw",
+      "https://imgs.search.brave.com/Lhg4iojzIuQhvh_Q-1Z5hLli0hPnjlEDvpb2z85IQl4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pdmFt/LmVzL3dwLWNvbnRl/bnQvdXBsb2Fkcy9l/eHBvc2ljaW9uZXMv/ZXNjZW5hcy1kZS1s/YS1jb2xlY2Npb24t/ZGVsLWl2YW0taGFj/ZXItcGFpc2FqZS8y/NDAzMDZfU0VDX0Vz/Y2VuYS1JXzA2OC04/NjB4NjYwLmpwZw"
+    ]
+  },
+  {
+    "id": 15,
+    "titulo": "Centro de Arte Hortensia Herrero",
+    "badgeNavidad": "🚫 Cerrado 31 Dic y 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Colección privada de arte contemporáneo internacional en el restaurado Palacio Valeriola. Abierto 29-30 dic y 2 ene; cerrado 31 dic y 1 ene.",
+    "precio": 10,
+    "url": "https://www.youtube.com/watch?v=1DqBv8IYXVE",
+    "webOficial": "https://www.cahh.es/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/Ms9loffHzRNIaVgXzq1mRzAGEVlAUV5fafmuhKUNmks/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hcnF1/aXRlY3R1cmF2aXZh/LmNvbS9hc3NldHMv/dXBsb2Fkcy9vYnJh/cy81NjQxOC9hdl9t/ZWRpdW1fX2F2XzI2/Njk4OS53ZWJwP2g9/ZDYzYjE4ODM",
+      "https://imgs.search.brave.com/yeBl7Osuu9WPoTkw_DTIv7BfN9b3xa2fSuyNSzsdjrw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hd3Mt/dGlxZXRzLWNkbi5p/bWdpeC5uZXQvaW1h/Z2VzL2NvbnRlbnQv/MTgxYTUxZjRhNDU3/NGYyMjkwMzgyYTlm/MWRhOWE1MzUuanBl/Zz9hdXRvPWZvcm1h/dCZmaXQ9Y3JvcCZx/PTc1Jnc9OTAw",
+      "https://imgs.search.brave.com/OuckAfjXexeXVt5Paj-yJ5laq3hBkOWZAHzHkyiTNdI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly92YWxl/bmNpYWNpdHkuZXMv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MTEvQVBMQTAzMTMt/TWVqb3JhZG8tTlJf/MTF6b24tMS0xLTEx/NzB4NzgwLmpwZw"
+    ]
+  },
+  {
+    "id": 16,
+    "titulo": "Centre del Carme Cultura Contemporània (CCCC)",
+    "badgeNavidad": "🎄 Belén y Exposiciones",
+    "abierto1Ene": false,
+    "especialNavidad": true,
+    "descripcion": "Antiguo convento con claustros góticos y renacentistas y exposiciones actuales. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 0,
+    "url": "https://www.youtube.com/watch?v=sGkKAUy5JQg",
+    "webOficial": "https://www.consorcimuseus.gva.es/centre-del-carme/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/nIuMM0owBywaO5FgfhcBV5Efsvse-uyqupaco0641AA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvXzA5/QTkxNTIuanBnP2l0/b2s9dmh4REdBalE",
+      "https://imgs.search.brave.com/eaAjQmSjph13D-f77Tvsx9GBYNtRnpteJP4ZSqwzcJs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG5z/My5tdXNldW1zcGVk/aWEubmV0L21lZGlh/L2l0ZW1zL29yaWdp/bmFscy81MzkwLUND/Q0MtQ2VudHJlLWRl/bC1DYXJtZS1DdWx0/dXJhLUNvbnRlbXBv/cmFuaWEtVnFoUWEu/anBn",
+      "https://imgs.search.brave.com/n52_i7_pU-vYSvgyMBXoktwRTZhqa-UdoNetuZ92fPc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vd3d3LnBv/Y2tldG1hZ2F6aW5l/LmVzL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDE3LzA3L1BPQ0tF/VF9DQ0NDXzAxLmpw/Zz9yZXNpemU9MTIw/MCw2ODAmc3NsPTE"
+    ]
+  },
+  {
+    "id": 17,
+    "titulo": "CaixaForum Valencia (Ágora)",
+    "badgeNavidad": "🎆 Consultar 1 Ene Tarde",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Exposiciones inmersivas y culturales dentro del edificio Ágora en la Ciudad de las Artes. Abierto 29-31 dic y 2 ene (1 ene consultar apertura tarde).",
+    "precio": 6,
+    "url": "https://www.youtube.com/watch?v=Si3pMmDS_fs",
+    "webOficial": "https://caixaforum.org/es/valencia",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/ZOQSiCwH4wB-siIHF6Bm5nsm9azX4yBJVMA6S6Jv7DI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/bWV0YWxvY3VzLmVz/L3NpdGVzL2RlZmF1/bHQvZmlsZXMvc3R5/bGVzL21vcGlzX25l/d3NfZ2FsbGVyeV9m/aXJzdF9kZXNrb3Av/cHVibGljL21ldGFs/b2N1c19ydWl6Z2Vs/aV9jYWl4YWZvcnVt/LXZhbGVuY2lhX21p/Z3VlbC1sb3Jlbnpv/XzAyLmpwZz9pdG9r/PS1zX2RkS3Zv",
+      "https://imgs.search.brave.com/OjdYgwSgB6N7zO2Ep4hKYNWT3TtmadXCsSaOQyYo66U/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aWd1enppbmkuY29t/L2dsb2JhbGFzc2V0/cy9wcm9qZWN0cy9j/YWl4YS1mb3J1bS9j/YWl4YWZvcnVtLWln/dXp6aW5pLmpwZw",
+      "https://imgs.search.brave.com/k2qSeermMAR6jdtqzZ8wjRGwSQDKVJ_AKgk-RjJpkF4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuc29jb3RlYy5l/cy9zM2ZzLXB1Ymxp/Yy9zdHlsZXMvMTQ0/MHg1OTAvcHVibGlj/LzIwMjMtMDMvZWQt/Y2F4YWZvcnVtY292/ZXItcHJvamVjdC0x/NDQxeDU5MC0xMDAu/d2VicD9pdG9rPU1v/UjBlQkQy"
+    ]
+  },
+  {
+    "id": 18,
+    "titulo": "Museo Fallero de Valencia",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Colección de todos los 'ninots indultats' salvados del fuego desde 1934. Abierto 29-31 dic (mañana) y 2 ene; cerrado 1 ene.",
+    "precio": 2,
+    "url": "https://www.youtube.com/watch?v=_FKEB-4ekKw",
+    "webOficial": "https://www.valencia.es/-/infociudad-museo-fallero-de-valencia",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/8F8_wxMlNwa0KX1YrYUa2GZvrYeu1mdbMp_hDsTkfak/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90dXJp/c21vbWVkaXRlcnJh/bmVvLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNS8xMS9t/dXNlby1mYWxsZXJv/LWRlLXZhbGVuY2lh/LmpwZy53ZWJw",
+      "https://imgs.search.brave.com/KZKvtz1EJjTm_IbsteKninQ1xr-IO_o38pMraAPTkZU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zYXBv/c3lwcmluY2VzYXMu/ZWxtdW5kby5lcy9h/c3NldHMvMjAxMy8x/MC9tdXNlby1mYWxs/ZXJvLmpwZw",
+      "https://imgs.search.brave.com/1ETVuEHfyzES0_Fgja5tAp7tM7RGVJlzvJLVHhc5U5k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZmFsbGFzdmFsZW5j/aWEuY29tL3NpdGUv/Y29yZS9jYWNoZS9n/YWxsZXJ5aW1hZ2Uv/NjQvcGhwUlhRbGdi/LTE0OTYzMDkwNjQu/anBnLzgwMC81NjA"
+    ]
+  },
+  {
+    "id": 19,
+    "titulo": "Centro Arqueológico de L'Almoina",
+    "badgeNavidad": "🚫 Cerrado 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Yacimiento subterráneo con restos de la Valentia romana, visigoda y árabe bajo lámina de agua. Abierto 29-31 dic y 2 ene; cerrado 1 ene.",
+    "precio": 2,
+    "url": "https://www.youtube.com/watch?v=jvZ7JjbBJZM",
+    "webOficial": "https://www.valencia.es/val/almoina/inici",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/-9eh389kAvH9hh6zsQVobuLaD-XHPGvDjmDrxGy4cZw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/amRpZXphcm5hbC5j/b20vdmFsZW5jaWFs/YWFsbW9pbmFwbGF6/YTAzLmpwZw",
+      "https://imgs.search.brave.com/RJbwD9vAT_jfJrpTvc9pEzWxdNtXN72lzQnU8Mgj99w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9oaXNl/bmRhLmd2YS5lcy9k/b2N1bWVudHMvOTA1/OTgyOTIvMTY0MDQ1/Njk2L0wnQWxtb2lu/YStyb21hbmEuanBn/L2YwY2RkMDBlLTRj/YzAtNGE2Yi05ZTY4/LWZjNTg1ODhmZDkw/OD90PTE0ODc5Mjg3/MTMzMjE",
+      "https://imgs.search.brave.com/Fxh6KT273ZjdBmNFoT6pIFHpynJr9e6HScGr3nrtrU8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/bWlzc2lvbnN2YWxl/bmNpYS5ldS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyMy8wMy9Q/cm90ZWNjaW9uLWFt/YmllbnRhbC1kZWwt/Q2VudHJvLUFycXVl/b2xvZ2ljby1kZS1M/YS1BbG1vaW5hLmpw/Zw"
+    ]
+  },
+  {
+    "id": 20,
+    "titulo": "Mercado Central de Valencia",
+    "badgeNavidad": "🥂 Compras Nochevieja",
+    "abierto1Ene": false,
+    "especialNavidad": true,
+    "descripcion": "Catedral modernista del producto fresco con más de 1.000 puestos y zona de tapas. Abierto 29-31 dic (7:30-15h) y 2 ene; cerrado 1 ene.",
+    "precio": 0,
+    "url": "https://www.mercadocentralvalencia.es/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/_L9J5_43kr6Y-1AVbLooQ16SbudjZRT897w33fgT3VM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZWxkaWFyaW8u/ZXMvY2xpcC81MWVl/NzJmYS1jZTEwLTQ1/ZmQtOTY5ZC0yMGRi/NjBmNDJkYWJfMTYt/OS1kaXNjb3Zlci1h/c3BlY3QtcmF0aW9f/ZGVmYXVsdF8xMTM2/OTc0LmpwZw",
+      "https://imgs.search.brave.com/pWTVXVCaMeubRnMwQs6towBCmpgIT9Phwgi2JF-dyzg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tdWx0/aW1lZGlhLmNvbXVu/aXRhdHZhbGVuY2lh/bmEuY29tLzlBRTQ2/QkVEMjQ0NTQ3QkY4/ODBFMDA3NUI0MkFF/QkEwL2ltZy9CQ0M3/M0Y4OTg1QTA0QzE5/ODgxNkUzMzg4OEE4/QzZBOC9NZXJjYWRv/X0NlbnRyYWxfX0I0/QTQ5NzguanBnP3Jl/c3BvbnNpdmU",
+      "https://imgs.search.brave.com/4jApMSgXIm1hWriECXA_SUiUIp_mSn7sraKEaZoQqg8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTk3/NTE4MTkwOC9waG90/by9tZXJjYWRvLWNl/bnRyYWwtaW4tb2xk/LXRvd24tb2YtdmFs/ZW5jaWEtY2l0eS1z/cGFpbi5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9LWFLbW5k/aE1GMjIzdjdnemtW/NG9DOVVLbjhGM0xK/QzRaeS1lUHEyb1B4/ND0"
+    ]
+  },
+  {
+    "id": 21,
+    "titulo": "Mercado de Colón",
+    "badgeNavidad": "🎄 Árbol y Horchata 1 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": true,
+    "descripcion": "Edificio modernista restaurado con cafeterías, horchaterías tradicionales y gastronomía. Abierto todos los días (1 ene apertura mediodía/tarde).",
+    "precio": 0,
+    "url": "https://www.youtube.com/watch?v=6My7zqFINHI",
+    "webOficial": "https://www.mercadocentralvalencia.es/",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/wY5I5ny3DDysdTOhLzu5xYxJD22n1lKRvqLSr_GBTw0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmFsZW5jaWFib25p/dGEuZXMvd3AtY29u/dGVudC91cGxvYWRz/LzIwMTYvMTIvTWVy/Y2Fkb19kZV9Db2wl/QzMlQjNuX1ZhbGVu/Y2lhX0VzcGElQzMl/QjFhXzIwMTQtMDYt/MjlfRERfMDkuanBn",
+      "https://imgs.search.brave.com/s3LJ9QpJIYlqxf8Vn29z1Q9jy-Zyzp5DSSmHEf2I3Fc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c3BhaW4uaW5mby9l/eHBvcnQvc2l0ZXMv/c2VndHVyLy5jb250/ZW50L2ltYWdlbmVz/L2NhYmVjZXJhcy1n/cmFuZGVzL3ZhbGVu/Y2lhL21lcmNhZG8t/Y29sb24tdmFsZW5j/aWEtczU3MTQwMzIw/Ni1jLWVkLXJhZHUt/YmVyY2FuLmpwZ182/MDQ4ODkzODkuanBn",
+      "https://imgs.search.brave.com/th7N0XsttL2sRAm7ApOab5UsEmzajD3tBUG968HDtkA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmVybzR0cmF2ZWwu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDIwLzA4L01lcmNh/ZG8tQ29sJUMzJUIz/bi1pbnRlcmlvci1z/Y2FsZWQuanBn"
+    ]
+  },
+  {
+    "id": 22,
+    "titulo": "Jardín Botánico de la Universitat de València",
+    "badgeNavidad": "🚫 Cerrado 31 Dic y 1 Ene",
+    "abierto1Ene": false,
+    "especialNavidad": false,
+    "descripcion": "Jardín histórico con más de 4.500 especies vegetales e invernaderos decimonónicos. Abierto 29-30 dic y 2 ene; cerrado 31 dic y 1 ene.",
+    "precio": 3,
+    "url": "https://www.jardibotanic.org/",
+    "modoEscritorio": true,
+    "fotos": [
+      "https://imgs.search.brave.com/u7JFIjkc4E6pcG4FWaWVG-ofU3rGVhr37jQmm2hCj1A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/amRpZXphcm5hbC5j/b20vdmFsZW5jaWFq/YXJkaW5ib3Rhbmlj/b3VtYnJhY3VsbzA5/LmpwZw",
+      "https://imgs.search.brave.com/M-GqckreBlYTM2hHWj6Dz5BCppteGioksNv3aofaPWo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvamFy/ZGluLWJvdGFuaWNv/LXZhbGVuY2lhXzJf/SC5qcGc_aXRvaz0x/S1R1X0Ywbw",
+      "https://imgs.search.brave.com/sCqWh3LZ4VZELoNsGB1tSHIMntq2R4ZaUbCzoCsif6I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ndi1t/dXNlaWEuZWR1Lmd2/YS5lcy9pbWFnZW5l/cy9tdXNlb3MvNzIv/MS5qcGc"
+    ]
+  },
+  {
+    "id": 23,
+    "titulo": "Jardín del Turia (Tramo Palau - Puente de las Flores)",
+    "badgeNavidad": "🎆 Abierto 24h Todo el Año",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Parque urbano de 9 km en el antiguo cauce del río con puentes históricos y zonas verdes. Acceso libre 24 horas todos los días.",
+    "precio": 0,
+    "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3079.963241937615!2d-0.3653528234824822!3d39.47015691270804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6048ad34b52a45%3A0x1c79d860671dc888!2sJard%C3%ADn%20del%20Turia!5e1!3m2!1ses!2ses!4v1732880000000",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/d-ZrREBEdMilCf67Wubw3F5Kim9UuKLQUQtRXia8KD4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvamFy/ZGluZXMtdHVyaWEt/YWVyZWEuanBnP2l0/b2s9ZWx6T3VpQU4",
+      "https://imgs.search.brave.com/hKrCOJYkOZF-uQq0BWo9lwrzVE6TJTq0yuCAGD5COKw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE2LzI5LzkzLzUz/LzM2MF9GXzE2Mjk5/MzUzNTFfOHc1Qjgy/dWMzOWkwazQwbkk1/SWRheGhDeW9UQlE2/MVUuanBn",
+      "https://imgs.search.brave.com/Maaq_aLSE-1yyHfLm3A_RkDpr3uEs5XDERWx5AZ3LSA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjIx/OTY5Njc3MS9waG90/by9zdHVubmluZy10/dXJpYS1nYXJkZW5z/LWF0LXZhbGVuY2lh/LXZhbGVuY2UtY29t/bXVuaXR5LXNwYWlu/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz02YUZ0MDdRV0M1/TVpuS3BFMVY2RWF6/UjlmZW9Vc3BKd3Rw/LUhYcjNuVVNnPQ"
+    ]
+  },
+  {
+    "id": 24,
+    "titulo": "Jardines del Real (Viveros)",
+    "badgeNavidad": "🎆 Abierto 1 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Parque histórico con rosaledas, estanques, esculturas y aviario junto al Museo de Bellas Artes. Abierto todos los días (7:30 a 20:30).",
+    "precio": 0,
+    "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3079.569823415781!2d-0.3698123234821515!3d39.4790451121779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6048aeb574c4fd%3A0x9a36cc334bfef721!2sJardines%20del%20Real!5e1!3m2!1ses!2ses!4v1732880000001",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/39UOTqlVMkGGW_-uFQfADbDjoyzeb-iyBYBl4fpNP38/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5qaW1jZG4uY29t/L2FwcC9jbXMvaW1h/Z2UvdHJhbnNmL2Rp/bWVuc2lvbj00MzZ4/MTAwMDA6Zm9ybWF0/PWpwZy9wYXRoL3Nm/OWYzZmMwMGNiYTUx/YWU0L2ltYWdlL2k5/OGNkNzViNDE5NzIw/NTQ0L3ZlcnNpb24v/MTc2OTU5NTQxMi9l/bi1sYS1taXRvbG9n/JUMzJUFEYS1yb21h/bmEtZmxvcmEtZGVs/LWxhdCVDMyVBRG4t/Zmxvcy1mbG9yLWxs/YW1hZGEtbGEtbWFk/cmUtZGUtbGFzLWZs/b3Jlcy1lcy11bmEt/dmllamEtZGlvc2Et/Z2VudWluYS1pdCVD/MyVBMWxpY2EtcXVl/LWxvLWVyYS1kZS1s/b3MtZnJ1dGFsZXMu/anBn",
+      "https://imgs.search.brave.com/N-o5MxxpDFs3j9ak0MSsvu5yqIdhgMN9Wlx1PAJA3WM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmluY2NpaG90ZWxl/cy5jb20vdXBsb2Fk/cy9maWxlcy9jbXNf/YXBwcy9hcmNoaXZv/L3dwLWltYWdlLTEy/NDg1L2phcmRpbmVz/LWRlbC1yZWFsLTEw/MjR4Njg4LmpwZw",
+      "https://imgs.search.brave.com/hxZ7FB_VZ69Sp4r_hNFxqDCQpg8-Spl1T1iQAvsCEGg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9uaXRz/ZGV2aXZlcnMuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIy/LzAyL0pWLTAxLmpw/Zw"
+    ]
+  },
+  {
+    "id": 25,
+    "titulo": "Parque de Cabecera",
+    "badgeNavidad": "🎆 Abierto 24h Todo el Año",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Extenso parque paisajístico con gran lago central, colina mirador y senderos en el extremo oeste del Turia. Abierto 24h todos los días.",
+    "precio": 0,
+    "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3079.671234891234!2d-0.4089123234822111!3d39.4767512123145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604f7a6d123456%3A0x789abc123def456!2sParque%20de%20Cabecera!5e1!3m2!1ses!2ses!4v1732880000002",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/wwrA-LlGMTxutGMs3OHFUJZpEpAD4wNiyRQV4iRnA4E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5qaW1jZG4uY29t/L2FwcC9jbXMvaW1h/Z2UvdHJhbnNmL25v/bmUvcGF0aC9zZjlm/M2ZjMDBjYmE1MWFl/NC9pbWFnZS9pNzVm/Mjc2NGFhN2FiNzNi/MS92ZXJzaW9uLzE2/MzgyNzU5MzUvbGFn/by1kZWwtcGFycXVl/LWRlLWNhYmVjZXJh/LWRlLXZhbGVuY2lh/LXktYWwtZm9uZG8t/bGEtcGFzYXJlbGEt/cXVlLWlkZSVDMyVC/My1lbC1hcnF1aXRl/Y3RvLWx1aXMtbWFy/JUMzJUFEYS1vcnRp/ei12YWxlcm8uanBn",
+      "https://imgs.search.brave.com/wwrA-LlGMTxutGMs3OHFUJZpEpAD4wNiyRQV4iRnA4E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5qaW1jZG4uY29t/L2FwcC9jbXMvaW1h/Z2UvdHJhbnNmL25v/bmUvcGF0aC9zZjlm/M2ZjMDBjYmE1MWFl/NC9pbWFnZS9pNzVm/Mjc2NGFhN2FiNzNi/MS92ZXJzaW9uLzE2/MzgyNzU5MzUvbGFn/by1kZWwtcGFycXVl/LWRlLWNhYmVjZXJh/LWRlLXZhbGVuY2lh/LXktYWwtZm9uZG8t/bGEtcGFzYXJlbGEt/cXVlLWlkZSVDMyVC/My1lbC1hcnF1aXRl/Y3RvLWx1aXMtbWFy/JUMzJUFEYS1vcnRp/ei12YWxlcm8uanBn",
+      "https://imgs.search.brave.com/E_hOEyEJ_sJSibIBihMUZXjvkdZ8IS8ugOqNpax9EkI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/amRpZXphcm5hbC5j/b20vdmFsZW5jaWFw/YXJxdWVkZWNhYmVj/ZXJhMDkuanBn"
+    ]
+  },
+  {
+    "id": 26,
+    "titulo": "Parque Central de Valencia",
+    "badgeNavidad": "🎆 Abierto 1 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Parque contemporáneo diseñado por Kathryn Gustafson con canales de agua, pérgolas y jardines florales. Abierto todos los días.",
+    "precio": 0,
+    "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3080.354123987654!2d-0.3765432234828123!3d39.4613214132356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604f36e1234567%3A0xabcdef1234567890!2sParc%20Central!5e1!3m2!1ses!2ses!4v1732880000003",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/9V-sXPpLM2PAVp_vADlWjntCMJNkBcZ6XhhDiULoxxY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9sYW5k/ZXppbmUuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIzLzAz/LzIxNVZDUF9OMjcw/NV9tZWRpdW0tMTI3/MHg4NDguanBn",
+      "https://imgs.search.brave.com/iDNQN3PH-lE9hz9yCoA56q8hH7w0azl2837kU2OamSQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9sYW5k/c2NhcGUuY29hYy5u/ZXQvc2l0ZXMvZGVm/YXVsdC9maWxlcy9z/dHlsZXMvcmVkdWNp/cl9jYWxpZGFkL3B1/YmxpYy8yMDIwLTA3/L1ZhbGVuY2lhJTIw/S2V5JTIwSW1hZ2Ul/MjAxLmpwZz9pdG9r/PUVTZXFlR0dC",
+      "https://imgs.search.brave.com/ZtJ7P0faM7CcaVc3QQqAPErNNkeTpZ0xDg0AxXhgaD0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hZ2Vu/ZGFkZWlzYS5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMTkv/MDgvcGFycXVlLWNl/bnRyYWxfcnV6YWZh/X21hbGlsbGEtMTAy/NHg2NDEuanBn"
+    ]
+  },
+  {
+    "id": 27,
+    "titulo": "Paseo en Barca por La Albufera",
+    "badgeNavidad": "🌅 Operativo 29 Dic - 2 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Recorrido en barca tradicional al atardecer por el lago de El Palmar y observación de aves. Operativo todos los días (reservar para 1 ene).",
+    "precio": 6,
+    "url": "https://www.visitvalencia.com/que-hacer-valencia/naturaleza-en-valencia/albufera-valencia",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/GqsQ5C12jbOneI1ItxBG9c8w0zBngi47rgOyVzjI18E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/YXN0dXJpYXNtdW5k/aWFsLmNvbS9ub3Rp/Y2lhcy9mb3Rvcy8v/MTQzNTQ1XzFfdGh1/bWIuanBn",
+      "https://imgs.search.brave.com/RzBpTgp_6ufvRjCUdtV6PJF_1oT1xitH-iA5Jg5rIy8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hbGJ1/ZmVyYWVuYmFyY2Eu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzA4L05hdmVn/YW5kby1wb3ItbGEt/QWxidWZlcmEtYWwt/YXRhcmRlY2VyLndl/YnA",
+      "https://imgs.search.brave.com/Bqag28mc0AqAHEHzGMHCBnaKwfIORYzbNIEx_l-8PuI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wYXNl/b3NlbmJhcmNhbGFw/b3N0YS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjMvMDcv/MjAyNC0wOS0wOF8x/OS0wMS00OF85OTkt/c2NhbGVkLmpwZw"
+    ]
+  },
+  {
+    "id": 28,
+    "titulo": "Pista de Hielo y Carrusel - Plaza del Ayuntamiento",
+    "badgeNavidad": "⛸️ Especial Navidad & Luces",
+    "abierto1Ene": true,
+    "especialNavidad": true,
+    "descripcion": "Pista de patinaje navideña, carrusel clásico e iluminación festiva en el centro de Valencia. Abierto todos los días (1 ene por la tarde).",
+    "precio": 9,
+    "url": "https://www.visitvalencia.com/agenda-valencia/navidad-en-valencia",
+    "modoEscritorio": false,
+    "fotos": [
+      "https://imgs.search.brave.com/TXDoNCt-YOqcDH8YOfSZ2A1IEGFYIfTBE9IVX0X52zA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dmlzaXR2YWxlbmNp/YS5jb20vc2l0ZXMv/ZGVmYXVsdC9maWxl/cy9zdHlsZXMvZnVs/bF93aWR0aF9nYWxs/ZXJ5X2Rlc2t0b3Av/cHVibGljL21lZGlh/L21lZGlhLWltYWdl/cy9pbWFnZXMvX01H/Xzc4NjFfMTAyNC5q/cGc_aXRvaz1Wck8y/OXJfeA",
+      "https://imgs.search.brave.com/fJDN_CasXqq4whDpwXFcovnyezwhypNCbTGtzAwkCX4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly92YWxl/bmNpYTM2NS5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MTIvcGlzdGEtaGll/bG8tdHJlbi1jYXJy/dXNlbC1uYXZpZGFk/LXZhbGVuY2lhLnBu/Zw",
+      "https://imgs.search.brave.com/ak3uZuSLfRWGJSdO70C2a1gZiuAUhZqOL9-uIksy_pk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9lc3Rh/dGljb3MtY2RuLnBy/ZW5zYWliZXJpY2Eu/ZXMvY2xpcC8wYzlh/ZjQ0ZS04NDU1LTRj/YjItYmZlNi1kN2Uy/NDAxZDgyMjNfYWx0/YS1saWJyZS1hc3Bl/Y3QtcmF0aW9fZGVm/YXVsdF8wLmpwZw"
+    ]
+  },
+  {
+    "id": 29,
+    "titulo": "Expojove (Feria de la Infancia y Juventud)",
+    "badgeNavidad": "🎄 Feria Navideña 29 Dic - 2 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": true,
+    "descripcion": "Gran feria navideña con talleres, espectáculos y atracciones en Feria Valencia. Abierto del 29 dic al 2 ene (31 dic mañana; 1 ene tarde).",
+    "precio": 5,
+    "url": "https://www.expojove.com/",
+    "modoEscritorio": false,
+    "fotos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": 30,
+    "titulo": "La Marina de Valencia y Playa de la Malvarrosa",
+    "badgeNavidad": "🎆 Paseo 1 Ene",
+    "abierto1Ene": true,
+    "especialNavidad": false,
+    "descripcion": "Paseo marítimo junto al edificio Veles e Vents, puerto deportivo y playa urbana. Acceso libre todos los días del año.",
+    "precio": 0,
+    "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3080.265432198765!2d-0.3265432234827456!3d39.4633214131154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd60485c12345678%3A0x123456789abcdef0!2sLa%20Marina%20de%20Val%C3%A8ncia!5e0!3m2!1ses!2ses!4v1732880000004",
+    "modoEscritorio": false,
+    "fotos": [
+      "",
+      "",
+      ""
+    ]
+  }
+]
