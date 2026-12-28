@@ -113,6 +113,18 @@
       right: -9px;
     }
   </style>
+  <link rel="stylesheet" href="leaflet/leaflet.css">
+  <script defer src="leaflet/leaflet.js"></script>
+  <script src="ruta.js"></script>
+  <script src="alojamiento.js"></script>
+  <script src="plan.js"></script>
+  <style>
+    #ruta {scroll-margin-top:135px}
+    #mapa {height:clamp(280px,46vh,510px);isolation:isolate;background:#e2e8f0}
+    .numero-ruta {display:grid;place-items:center;background:#b91c1c;color:white;border:2px solid white;border-radius:50%;font:bold 13px sans-serif;box-shadow:0 2px 6px #0005;width:30px;height:30px;flex:none}
+    #orden button {display:flex;align-items:center;text-align:left;gap:10px;padding:7px 14px;width:100%;font-size:13px;font-weight:700}
+    #orden button:hover {background:#fff7ed}
+  </style>
 </head>
 
 <body class="text-slate-800 antialiased pb-28">
@@ -197,7 +209,7 @@
         <span>Todas (<span id="filter-total-count">0</span>)</span>
       </button>
 
-      <button type="button" onclick="aplicarFiltro('seleccionadas')" data-filter="seleccionadas"
+      <button type="button" onclick="aplicarFiltro('seleccionadas', true)" data-filter="seleccionadas"
         class="filter-pill py-2 px-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 bg-slate-100 text-slate-700 active:bg-slate-200 transition-all">
         <span>✅</span>
         <span>Mi Ruta (<span id="filter-selected-count">0</span>)</span>
@@ -225,6 +237,71 @@
     </div>
   </nav>
 
+  <section id="ruta" hidden class="max-w-6xl mx-auto px-3 sm:px-6 pt-4" aria-label="Ruta por Valencia">
+    <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-200 bg-white">
+      <div id="vistas" class="p-3 flex flex-wrap gap-2"></div>
+      <div id="mapa" aria-label="Mapa de paradas"></div>
+      <div class="p-4 flex items-center justify-between gap-3">
+        <div aria-live="polite">
+          <h2 class="font-extrabold text-slate-900" id="resumen"></h2>
+          <p class="text-xs text-slate-600 mt-1" id="estado"></p>
+        </div>
+        <button id="invertir" class="rounded-xl bg-red-700 text-white text-xs font-bold p-3 shrink-0" type="button">Invertir ruta</button>
+      </div>
+      <ol id="orden" class="max-h-56 overflow-y-auto border-t border-slate-100 py-2"></ol>
+    </div>
+  </section>
+<section id="plan" hidden class="max-w-6xl mx-auto px-3 sm:px-6 pt-4">
+  <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-200 bg-white">
+    <div class="bg-slate-900 text-white p-4">
+      <h2 class="font-extrabold text-lg">Itinerario por días</h2>
+      <p class="text-xs text-amber-200 mt-1">29 dic – 2 ene · Llegada 15:00 · Regreso el 2 a las 16:00</p>
+    </div>
+    <div class="p-4">
+      <div class="flex flex-wrap gap-3 text-xs font-bold">
+        <label>Salida el 29
+          <select id="inicio29"><option value="1020">17:00</option><option value="1050">17:30</option><option value="1080" selected>18:00</option></select>
+        </label>
+        <label>Último día
+          <select id="ultimo"><option value="0">29 dic</option><option value="1">30 dic</option><option value="2">31 dic</option><option value="3">1 ene</option><option value="4" selected>2 ene</option></select>
+        </label>
+        <label>Fin del último día
+          <input type="time" id="finViaje" value="15:00">
+        </label>
+      </div>
+      <div class="mt-4 text-xs">
+        <button id="marcarHotel" class="font-bold underline" type="button">Marcar hotel en el mapa</button>
+        <button id="borrarHotel" type="button" class="ml-3 underline">Quitar hotel</button>
+        <p id="avisoHotel" class="mt-1 text-slate-600"></p>
+      </div>
+      <form id="buscarCasa" class="my-3 text-sm">
+        <label for="direccion" class="font-bold">Dirección del alojamiento en Valencia</label>
+        <div class="flex gap-2 mt-2"><input id="direccion" required class="border rounded-lg p-2 min-w-0 flex-1" placeholder="Calle y número"><button class="bg-slate-900 rounded-lg text-white p-2">Buscar</button></div>
+        <small>Al buscar se envía la dirección a OpenStreetMap (Nominatim). Elige un resultado para guardar el hotel en este navegador.</small>
+        <div id="resultados" aria-live="polite"></div>
+      </form>
+      <div id="compras" class="rounded-xl bg-emerald-50 p-3 my-4 text-emerald-950 text-sm">
+        <label class="flex items-center gap-2 font-bold"><input type="checkbox" id="super"> Reservar 30 min para comprar el día 29</label>
+        <a class="inline-block underline mt-2 text-xs font-bold" href="https://www.google.com/maps/search/?api=1&query=supermercados+cerca+de+mi" target="_blank" rel="noopener noreferrer">Supermercados cerca de mí ↗</a>
+        <button id="verTiendas" type="button" class="block font-bold mt-3 underline">Ver supermercados del hotel en el mapa</button>
+        <div id="listaTiendas" class="text-xs"></div>
+        <a id="cercaHotel" hidden class="ml-3 underline text-xs font-bold" target="_blank" rel="noopener noreferrer">Cerca del hotel ↗</a>
+      </div>
+      <div id="dias" class="flex flex-wrap gap-2"></div>
+      <div id="agenda" aria-live="polite"></div>
+      <p id="pendientes" class="text-xs text-amber-900 mt-2"></p>
+      <p class="text-xs text-slate-500 mt-3">Plan orientativo según el catálogo. Las duraciones y los trayectos son estimaciones. Confirma los horarios festivos y las reservas antes de ir.</p>
+    </div>
+  </div>
+</section>
+<style>
+#plan select,#plan input[type=time]{display:block;padding:8px;border:1px solid #cbd5e1;border-radius:9px;margin-top:5px;background:white}
+:is(#dias,#vistas) button{padding:9px 11px;background:#f1f5f9;border-radius:10px;font-size:12px;font-weight:800}
+:is(#dias,#vistas) button[aria-pressed=true]{background:#b91c1c;color:white}
+#agenda article{display:grid;grid-template-columns:90px 1fr;gap:8px;padding:13px 0;border-bottom:1px solid #e2e8f0;font-size:13px}
+#agenda time{font-weight:800;color:#991b1b;font-size:12px}
+#agenda small{display:block;color:#475569;margin-top:4px}
+</style>
   <!-- Grid Adaptable -->
   <main id="catalog" class="max-w-6xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
     <div class="col-span-full text-center py-12 text-slate-500 text-sm">
@@ -269,7 +346,7 @@
   <footer
     class="fixed bottom-0 inset-x-0 bg-gradient-to-r from-slate-950 via-red-950 to-slate-950 backdrop-blur-md text-white px-3.5 sm:px-6 pt-3 safe-bottom shadow-[0_-6px_25px_rgba(0,0,0,0.28)] z-40 border-t-2 border-amber-400/70">
     <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
-      <button type="button" onclick="aplicarFiltro('seleccionadas')" class="flex items-center gap-2.5 text-left group">
+      <button type="button" onclick="aplicarFiltro('seleccionadas', true)" class="flex items-center gap-2.5 text-left group">
         <span id="count"
           class="inline-flex items-center justify-center min-w-[30px] h-7 px-2 rounded-full bg-amber-400 text-slate-950 font-extrabold text-sm shadow-sm">
           0
@@ -589,7 +666,7 @@
       iniciarCargaEscalonada();
     }
 
-    function aplicarFiltro(tipo) {
+    function aplicarFiltro(tipo, subir = false) {
       filtroActual = tipo;
 
       document.querySelectorAll('.filter-pill').forEach(btn => {
@@ -609,6 +686,7 @@
         const card = document.getElementById(`card-${act.id}`);
         if (!card) return;
 
+        card.style.order = '';
         let mostrar = true;
         if (tipo === 'seleccionadas') mostrar = seleccionadas.has(act.id);
         else if (tipo === 'abierto1ene') mostrar = act.abierto1Ene;
@@ -619,8 +697,12 @@
         if (mostrar) visibles++;
       });
 
+      const elegidas = tipo === 'seleccionadas' ? actividades.filter(a => seleccionadas.has(a.id)) : [];
+
+      actualizarPlan(tipo === 'seleccionadas', elegidas, subir);
       emptyFilterEl.classList.toggle('hidden', visibles > 0);
       ajustarIframesEscritorio();
+      if (subir && !visibles) document.getElementById('plan').scrollIntoView({block:'center'});
     }
 
     function actualizarCarruselUI(id) {

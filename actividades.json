@@ -1,6 +1,7 @@
 [
   {
     "id": 1,
+    "paradas": [[39.4542, -0.3486]],
     "titulo": "Oceanogràfic de Valencia",
     "badgeNavidad": "🎆 Abierto 1 Ene (12h)",
     "abierto1Ene": true,
@@ -19,6 +20,7 @@
   },
   {
     "id": 2,
+    "paradas": [[39.47835, -0.40702]],
     "titulo": "BIOPARC Valencia",
     "badgeNavidad": "🎆 Abierto 1 Ene (11h)",
     "abierto1Ene": true,
@@ -37,6 +39,7 @@
   },
   {
     "id": 3,
+    "paradas": [[39.4542, -0.3486], [39.45668, -0.35355]],
     "titulo": "Oceanogràfic + Museo Príncipe Felipe",
     "badgeNavidad": "🎆 Abierto Todo el Año",
     "abierto1Ene": true,
@@ -52,6 +55,7 @@
   },
   {
     "id": 4,
+    "paradas": [[39.46245, -0.35971]],
     "titulo": "Estatua de Gulliver (Vista 360°)",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -67,6 +71,7 @@
   },
   {
     "id": 5,
+    "paradas": [[39.45668, -0.35355]],
     "titulo": "Museo de las Ciencias Príncipe Felipe",
     "badgeNavidad": "🎆 Abierto 29 Dic - 2 Ene",
     "abierto1Ene": true,
@@ -84,6 +89,7 @@
   },
   {
     "id": 6,
+    "paradas": [[39.45662, -0.35607]],
     "titulo": "Hemisfèric (Cine IMAX 3D)",
     "badgeNavidad": "🎆 Sesiones 1 Ene",
     "abierto1Ene": true,
@@ -101,6 +107,7 @@
   },
   {
     "id": 7,
+    "paradas": [[39.47405, -0.37828]],
     "titulo": "La Lonja de la Seda",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -118,6 +125,7 @@
   },
   {
     "id": 8,
+    "paradas": [[39.47929, -0.37598]],
     "titulo": "Torres de Serranos",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -135,6 +143,7 @@
   },
   {
     "id": 9,
+    "paradas": [[39.47566, -0.38338]],
     "titulo": "Torres de Quart",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -152,6 +161,7 @@
   },
   {
     "id": 10,
+    "paradas": [[39.47545, -0.37522]],
     "titulo": "Catedral de Valencia y Santo Cáliz",
     "badgeNavidad": "⛪ 1 Ene Solo Culto",
     "abierto1Ene": false,
@@ -168,6 +178,7 @@
   },
   {
     "id": 11,
+    "paradas": [[39.47551, -0.37562]],
     "titulo": "Subida al Miguelete (El Micalet)",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -184,6 +195,7 @@
   },
   {
     "id": 12,
+    "paradas": [[39.47652, -0.37904]],
     "titulo": "Iglesia de San Nicolás (Capilla Sixtina Valenciana)",
     "badgeNavidad": "⛪ 1 Ene Solo Culto",
     "abierto1Ene": false,
@@ -200,6 +212,7 @@
   },
   {
     "id": 13,
+    "paradas": [[39.47256, -0.37434]],
     "titulo": "Palacio del Marqués de Dos Aguas (Museo Nacional de Cerámica)",
     "badgeNavidad": "🚫 Cerrado 31 Dic y 1 Ene",
     "abierto1Ene": false,
@@ -217,6 +230,7 @@
   },
   {
     "id": 14,
+    "paradas": [[39.47979, -0.37067]],
     "titulo": "Museo de Bellas Artes de Valencia",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -234,6 +248,7 @@
   },
   {
     "id": 15,
+    "paradas": [[39.47968, -0.38309]],
     "titulo": "IVAM (Institut Valencià d'Art Modern)",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -250,6 +265,7 @@
   },
   {
     "id": 16,
+    "paradas": [[39.47343, -0.37243]],
     "titulo": "Centro de Arte Hortensia Herrero",
     "badgeNavidad": "🚫 Cerrado 31 Dic y 1 Ene",
     "abierto1Ene": false,
@@ -267,6 +283,7 @@
   },
   {
     "id": 17,
+    "paradas": [[39.47999, -0.37885]],
     "titulo": "Centre del Carme Cultura Contemporània (CCCC)",
     "badgeNavidad": "🎄 Belén y Exposiciones",
     "abierto1Ene": false,
@@ -284,6 +301,7 @@
   },
   {
     "id": 18,
+    "paradas": [[39.45446, -0.35171]],
     "titulo": "CaixaForum Valencia (Ágora)",
     "badgeNavidad": "🎆 Consultar 1 Ene Tarde",
     "abierto1Ene": true,
@@ -301,6 +319,7 @@
   },
   {
     "id": 19,
+    "paradas": [[39.45905, -0.35733]],
     "titulo": "Museo Fallero de Valencia",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -318,6 +337,7 @@
   },
   {
     "id": 20,
+    "paradas": [[39.47682, -0.37422]],
     "titulo": "Centro Arqueológico de L'Almoina",
     "badgeNavidad": "🚫 Cerrado 1 Ene",
     "abierto1Ene": false,
@@ -335,6 +355,7 @@
   },
   {
     "id": 21,
+    "paradas": [[39.47365, -0.37916]],
     "titulo": "Mercado Central de Valencia",
     "badgeNavidad": "🥂 Compras Nochevieja",
     "abierto1Ene": false,
@@ -351,6 +372,7 @@
   },
   {
     "id": 22,
+    "paradas": [[39.46866, -0.36812]],
     "titulo": "Mercado de Colón",
     "badgeNavidad": "🎄 Árbol y Horchata 1 Ene",
     "abierto1Ene": true,
@@ -368,6 +390,7 @@
   },
   {
     "id": 23,
+    "paradas": [[39.47578, -0.38683]],
     "titulo": "Jardín Botánico de la Universitat de València",
     "badgeNavidad": "🚫 Cerrado 31 Dic y 1 Ene",
     "abierto1Ene": false,
@@ -384,6 +407,7 @@
   },
   {
     "id": 24,
+    "paradas": [[39.46876, -0.36125]],
     "titulo": "Jardín del Turia (Tramo Palau - Puente de las Flores)",
     "badgeNavidad": "🎆 Abierto 24h Todo el Año",
     "abierto1Ene": true,
@@ -400,6 +424,7 @@
   },
   {
     "id": 25,
+    "paradas": [[39.47988, -0.36719]],
     "titulo": "Jardines del Real (Viveros)",
     "badgeNavidad": "🎆 Abierto 1 Ene",
     "abierto1Ene": true,
@@ -416,6 +441,7 @@
   },
   {
     "id": 26,
+    "paradas": [[39.4747, -0.40522]],
     "titulo": "Parque de Cabecera",
     "badgeNavidad": "🎆 Abierto 24h Todo el Año",
     "abierto1Ene": true,
@@ -432,6 +458,7 @@
   },
   {
     "id": 27,
+    "paradas": [[39.4588, -0.3775]],
     "titulo": "Parque Central de Valencia",
     "badgeNavidad": "🎆 Abierto 1 Ene",
     "abierto1Ene": true,
@@ -448,6 +475,7 @@
   },
   {
     "id": 28,
+    "paradas": [[39.3119, -0.31865]],
     "titulo": "Paseo en Barca por La Albufera",
     "badgeNavidad": "🌅 Operativo 29 Dic - 2 Ene",
     "abierto1Ene": true,
@@ -464,6 +492,7 @@
   },
   {
     "id": 29,
+    "paradas": [[39.46994, -0.37629]],
     "titulo": "Pista de Hielo y Carrusel - Plaza del Ayuntamiento",
     "badgeNavidad": "⛸️ Especial Navidad & Luces",
     "abierto1Ene": true,
@@ -480,6 +509,7 @@
   },
   {
     "id": 30,
+    "paradas": [[39.5027, -0.4264]],
     "titulo": "Expojove (Feria de la Infancia y Juventud)",
     "badgeNavidad": "🎄 Feria Navideña 29 Dic - 2 Ene",
     "abierto1Ene": true,
@@ -496,6 +526,7 @@
   },
   {
     "id": 31,
+    "paradas": [[39.46177, -0.32353], [39.4787, -0.32325]],
     "titulo": "La Marina de Valencia y Playa de la Malvarrosa",
     "badgeNavidad": "🎆 Paseo 1 Ene",
     "abierto1Ene": true,
